@@ -5,7 +5,7 @@ session_start();
 // ==========================================
 // 1. CONFIGURATION (SET YOUR PASSWORD HERE)
 // ==========================================
-$ADMIN_PASSWORD = 'YourSecretPassword123!'; 
+$ADMIN_PASSWORD = 'password'; 
 $JSON_FILE = __DIR__ . '/data/market.json';
 
 // ==========================================
