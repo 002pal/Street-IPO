@@ -22,8 +22,6 @@ No part of this project, branding, or associated domain assets may be reproduced
 For authorized inquiries regarding this domain or project, please contact:
 * **Owner:** [Animesh Pal]
 * **Email:** [apal42914@gmail.com]
-*  **Owner:** [Anirban Basu]
-* **Email:** [abkichen7@gmail.com]
 
 
 ## LIVE SITE
