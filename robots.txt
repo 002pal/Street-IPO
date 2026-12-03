@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin.php
+Disallow: /data/
+
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+Sitemap: https://streetfolio.net/sitemap.xml

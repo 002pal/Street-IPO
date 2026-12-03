@@ -1,0 +1,73 @@
+# Streetfolio
+
+> Indian IPO & Primary Market Tracker providing live Grey Market Premium (GMP) estimates, issue dates, price bands, subscription figures, and official registrar allotment links.
+
+## Core Pages
+- [Homepage & IPO Watchlist](https://streetfolio.net/): Overview of active, upcoming, and recently listed Mainboard and SME IPOs.
+- [IPO Tracker](https://streetfolio.net/ipo): Filterable schedule of Indian public issues with price bands and issue sizes.
+- [GMP Live](https://streetfolio.net/gmp): Indicative Grey Market Premium values and estimated listing gains.
+- [Allotment Status](https://streetfolio.net/allotment): Direct links to official registrar allotment portals (KFinTech, Link Intime, BSE, NSE).
+- [Market News & Guides](https://streetfolio.net/news): Educational explainers on IPO investing and primary markets.
+
+## Company & Legal
+- [About Streetfolio](https://streetfolio.net/about)
+- [Contact Us](https://streetfolio.net/contact)
+- [Terms & Financial Disclaimer](https://streetfolio.net/terms)
+
+
+
+
+
+STREETFOLIO WEBSITE - HOSTINGER INSTALLATION
+============================================
+
+WHAT IS INCLUDED
+- PHP-based responsive IPO dashboard
+- Overview, IPO tracker, IPO detail, GMP, allotment and news pages
+- Search and status filters on IPO tracker
+- Sample IPO and GMP figures clearly labelled as demo data
+- Editable sample dataset in data/market.php
+- No database or API key required for this starter version
+
+INSTALL ON HOSTINGER
+1. Download and extract streetfolio-hostinger.zip on your computer.
+2. Open Hostinger hPanel -> Websites -> Manage -> Files -> File Manager.
+3. Open public_html.
+4. Keep a backup of the existing default.php file, then remove/rename the Hostinger coming-soon page.
+5. Upload ALL files and folders from this package into public_html:
+   index.php, .htaccess, assets/, data/, partials/, README.txt
+6. Visit your domain. PHP must be enabled on the hosting plan.
+
+EDIT SAMPLE DATA
+- Open data/market.php in Hostinger File Manager.
+- Edit the $ipos array to change company names, category, status, price band,
+  issue size, lot size, GMP, dates, subscription and registrar link.
+- Edit the $news array to change sample article cards.
+- Save and refresh the website.
+
+IMPORTANT ABOUT LIVE DATA
+This package does not contain a live IPO/GMP API connection. It is intentionally
+labelled as sample/demo data. To connect a provider later, obtain the provider's
+API documentation, endpoint, authentication method and permitted usage. Do not
+put secret API keys in browser JavaScript. A server-side PHP integration can
+then replace the sample arrays.
+
+ALLOTMENT
+The starter allotment page links to the exchange websites as placeholders.
+Replace each registrarUrl in data/market.php with the verified official
+registrar's allotment-status page for that specific issue.
+
+BRANDING / RIGHTS
+This is an independently written starter implementation. It does not include
+Streetfolio's original source code, logo artwork, proprietary text or database.
+Use the Streetfolio name/logo only if you own or are authorized to use those
+rights. Otherwise replace the displayed name in index.php and page metadata.
+
+FINANCIAL DISCLAIMER
+The example IPO names, dates, prices, issue sizes, subscription and GMP values
+are fictional demonstration data and must not be relied upon for investing.
+Verify data against official exchange/company/registrar sources.
+
+company : street
+Developer : Mr. Pal 
+Github : https://github.com/002pal

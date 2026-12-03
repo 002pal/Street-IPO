@@ -1,0 +1,23 @@
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# ==========  IDG - 17.11 / 18.29 - 07 ==========
+# Redirect old/broken broken search index links to the real IPO page
+RewriteRule ^streetfolionetipo/?$ /ipo [L,R=301]
+
+# ==========  IDG - 17.11 / 18.55 - 08 ==========
+# Map sitemap.xml to sitemap.php
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+# Map clean URLs (e.g. /gmp, /ipo) to index.php?page=...
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(ipo|gmp|allotment|news|about)/?$ index.php?page=$1 [L,QSA]
+
+# Map individual IPO detail URLs (e.g. /ipo/nexora)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ipo/([A-Za-z0-9\-]+)/?$ index.php?page=ipo&id=$1 [L,QSA]
